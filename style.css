@@ -1,0 +1,70 @@
+/* Reset marginesów */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body i tło */
+body {
+    background: #f0f4f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Nagłówek */
+header {
+    text-align: center;
+    padding: 50px 20px;
+    background: #4f46e5;
+    color: white;
+}
+
+header h1 {
+    font-size: 2.5rem;
+}
+
+header p {
+    font-size: 1.2rem;
+    margin-top: 10px;
+}
+
+/* Sekcja powitalna */
+.welcome {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.welcome h2 {
+    color: #4f46e5;
+    margin-bottom: 20px;
+}
+
+.welcome p {
+    max-width: 600px;
+    margin: 0 auto 20px auto;
+}
+
+/* Przycisk */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #4f46e5;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background: #3730a3;
+}
+
+/* Stopka */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #e5e7eb;
+    margin-top: 40px;
+}
